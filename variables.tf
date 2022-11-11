@@ -2,5 +2,9 @@ variable "project_name" {
   description = "Globally unique lowercase prefix for resource names."
   type        = string
 
+  validation {
+    condition     = can(regex("^[a-z][a-z0-9]{2,19}$", var.project_name))
+    error_message = "Use 3-20 lowercase letters or digits, starting with a letter."
+  }
 }
 
