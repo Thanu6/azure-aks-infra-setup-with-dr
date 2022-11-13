@@ -8,3 +8,9 @@ variable "project_name" {
   }
 }
 
+variable "location" {
+  description = "Azure region for this deployment."
+  type        = string
+  default     = "centralindia"
+}
+
