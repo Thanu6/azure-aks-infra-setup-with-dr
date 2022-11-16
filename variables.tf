@@ -14,3 +14,10 @@ variable "location" {
   default     = "centralindia"
 }
 
+variable "deployment_mode" {
+  description = "Use recovery for the secondary region without creating a database."
+  type        = string
+  default     = "primary"
+
+}
+
