@@ -25,3 +25,9 @@ variable "deployment_mode" {
   }
 }
 
+variable "enable_aks" {
+  description = "Create AKS; set false to prepare recovery networking without a cluster."
+  type        = bool
+  default     = true
+}
+
