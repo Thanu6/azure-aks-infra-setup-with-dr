@@ -19,5 +19,9 @@ variable "deployment_mode" {
   type        = string
   default     = "primary"
 
+  validation {
+    condition     = contains(["primary", "recovery"], var.deployment_mode)
+    error_message = "Deployment mode must be primary or recovery."
+  }
 }
 
