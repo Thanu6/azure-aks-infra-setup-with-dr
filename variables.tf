@@ -36,5 +36,14 @@ variable "vnet_cidr" {
   type        = string
   default     = "10.40.0.0/16"
 
+  validation {
+    condition = try(
+      cidrnetmask(var.vnet_cidr) == "255.255.0.0" &&
+      cidrsubnet(var.vnet_cidr, 0, 0) == var.vnet_cidr &&
+      !contains(["10.1.0.0/16", "172.17.0.0/16"], var.vnet_cidr),
+      false
+    )
+    error_message = "Use an IPv4 /16 network that does not overlap the AKS service or Docker bridge CIDR."
+  }
 }
 
