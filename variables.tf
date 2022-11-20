@@ -31,3 +31,10 @@ variable "enable_aks" {
   default     = true
 }
 
+variable "vnet_cidr" {
+  description = "A /16 IPv4 network for this region."
+  type        = string
+  default     = "10.40.0.0/16"
+
+}
+
