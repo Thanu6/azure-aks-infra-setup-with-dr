@@ -47,3 +47,9 @@ variable "vnet_cidr" {
   }
 }
 
+variable "db_admin_username" {
+  description = "PostgreSQL administrator username."
+  type        = string
+  default     = "pgadminuser"
+}
+
