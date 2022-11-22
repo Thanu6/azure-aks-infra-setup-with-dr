@@ -56,5 +56,6 @@ variable "db_admin_username" {
 variable "db_admin_password" {
   description = "PostgreSQL administrator password; required for the primary deployment."
   type        = string
+  sensitive   = true
   default     = null
 }
