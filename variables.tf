@@ -53,3 +53,8 @@ variable "db_admin_username" {
   default     = "pgadminuser"
 }
 
+variable "db_admin_password" {
+  description = "PostgreSQL administrator password; required for the primary deployment."
+  type        = string
+  default     = null
+}
