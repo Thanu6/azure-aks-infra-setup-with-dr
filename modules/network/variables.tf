@@ -14,3 +14,6 @@ variable "vnet_cidr" {
   type = string
 }
 
+variable "tags" {
+  type = map(string)
+}
