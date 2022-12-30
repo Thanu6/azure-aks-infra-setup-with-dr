@@ -13,3 +13,10 @@ resource "azurerm_subnet" "aks" {
   address_prefixes     = [cidrsubnet(var.vnet_cidr, 4, 0)]
 }
 
+resource "azurerm_subnet" "database" {
+  name                 = "database"
+  resource_group_name  = var.resource_group_name
+  virtual_network_name = azurerm_virtual_network.main.name
+  address_prefixes     = [cidrsubnet(var.vnet_cidr, 8, 16)]
+}
+
