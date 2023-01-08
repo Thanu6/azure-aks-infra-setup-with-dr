@@ -18,5 +18,7 @@ resource "azurerm_subnet" "database" {
   resource_group_name  = var.resource_group_name
   virtual_network_name = azurerm_virtual_network.main.name
   address_prefixes     = [cidrsubnet(var.vnet_cidr, 8, 16)]
+  service_endpoints    = ["Microsoft.Storage"]
+
 }
 
