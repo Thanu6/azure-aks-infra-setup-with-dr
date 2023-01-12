@@ -20,5 +20,12 @@ resource "azurerm_subnet" "database" {
   address_prefixes     = [cidrsubnet(var.vnet_cidr, 8, 16)]
   service_endpoints    = ["Microsoft.Storage"]
 
+  delegation {
+    name = "postgresql"
+    service_delegation {
+      name    = "Microsoft.DBforPostgreSQL/flexibleServers"
+      actions = ["Microsoft.Network/virtualNetworks/subnets/join/action"]
+    }
+  }
 }
 
