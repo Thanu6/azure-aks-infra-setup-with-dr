@@ -29,3 +29,9 @@ resource "azurerm_subnet" "database" {
   }
 }
 
+resource "azurerm_route_table" "aks" {
+  name                = "${var.name}-aks-routes"
+  location            = var.location
+  resource_group_name = var.resource_group_name
+}
+
