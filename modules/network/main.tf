@@ -47,3 +47,10 @@ resource "azurerm_subnet_route_table_association" "aks" {
   route_table_id = azurerm_route_table.aks.id
 }
 
+resource "azurerm_public_ip" "nat" {
+  name                = "${var.name}-nat-ip"
+  location            = var.location
+  resource_group_name = var.resource_group_name
+  allocation_method   = "Static"
+}
+
