@@ -56,3 +56,9 @@ resource "azurerm_public_ip" "nat" {
   tags                = var.tags
 }
 
+resource "azurerm_nat_gateway" "main" {
+  name                = "${var.name}-nat"
+  location            = var.location
+  resource_group_name = var.resource_group_name
+}
+
