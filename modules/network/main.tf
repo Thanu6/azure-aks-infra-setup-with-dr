@@ -61,5 +61,6 @@ resource "azurerm_nat_gateway" "main" {
   location            = var.location
   resource_group_name = var.resource_group_name
   sku_name            = "Standard"
+  tags                = var.tags
 }
 
