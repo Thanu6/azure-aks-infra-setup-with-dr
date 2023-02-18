@@ -73,5 +73,6 @@ resource "azurerm_subnet_nat_gateway_association" "aks" {
   subnet_id      = azurerm_subnet.aks.id
   nat_gateway_id = azurerm_nat_gateway.main.id
 
+  depends_on = [azurerm_nat_gateway_public_ip_association.main]
 }
 
