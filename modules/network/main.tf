@@ -76,3 +76,8 @@ resource "azurerm_subnet_nat_gateway_association" "aks" {
   depends_on = [azurerm_nat_gateway_public_ip_association.main]
 }
 
+resource "azurerm_private_dns_zone" "database" {
+  name                = "${var.name}.postgres.database.azure.com"
+  resource_group_name = var.resource_group_name
+}
+
