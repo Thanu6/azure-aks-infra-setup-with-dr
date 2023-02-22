@@ -82,3 +82,9 @@ resource "azurerm_private_dns_zone" "database" {
   tags                = var.tags
 }
 
+resource "azurerm_private_dns_zone_virtual_network_link" "database" {
+  name                  = "${var.name}-database-link"
+  resource_group_name   = var.resource_group_name
+  private_dns_zone_name = azurerm_private_dns_zone.database.name
+  virtual_network_id    = azurerm_virtual_network.main.id
+}
