@@ -9,5 +9,9 @@ output "vnet_name" {
 output "aks_subnet_id" {
   value = azurerm_subnet.aks.id
 
+  depends_on = [
+    azurerm_subnet_nat_gateway_association.aks,
+    azurerm_subnet_route_table_association.aks,
+  ]
 }
 
