@@ -24,3 +24,6 @@ output "database_dns_zone_id" {
   depends_on = [azurerm_private_dns_zone_virtual_network_link.database]
 }
 
+output "nat_gateway_public_ip" {
+  value = azurerm_public_ip.nat.ip_address
+}
