@@ -21,5 +21,6 @@ output "database_subnet_id" {
 
 output "database_dns_zone_id" {
   value      = azurerm_private_dns_zone.database.id
+  depends_on = [azurerm_private_dns_zone_virtual_network_link.database]
 }
 
