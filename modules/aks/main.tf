@@ -11,3 +11,21 @@ resource "azurerm_role_assignment" "network" {
   principal_id         = azurerm_user_assigned_identity.cluster.principal_id
 }
 
+resource "azurerm_kubernetes_cluster" "main" {
+  name                                = "${var.name}-aks"
+  location                            = var.location
+  resource_group_name                 = var.resource_group_name
+  dns_prefix                          = "${var.name}-aks"
+  default_node_pool {
+    name           = "system"
+    node_count     = 2
+    vm_size        = "Standard_D2s_v3"
+    vnet_subnet_id = var.subnet_id
+  }
+
+  identity {
+    type         = "UserAssigned"
+    identity_ids = [azurerm_user_assigned_identity.cluster.id]
+  }
+
+}
