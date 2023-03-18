@@ -16,6 +16,7 @@ resource "azurerm_kubernetes_cluster" "main" {
   location                            = var.location
   resource_group_name                 = var.resource_group_name
   dns_prefix                          = "${var.name}-aks"
+  kubernetes_version                  = "1.24"
   default_node_pool {
     name           = "system"
     node_count     = 2
