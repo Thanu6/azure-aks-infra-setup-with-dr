@@ -20,6 +20,8 @@ resource "azurerm_kubernetes_cluster" "main" {
   private_cluster_enabled             = true
   private_cluster_public_fqdn_enabled = false
   role_based_access_control_enabled   = true
+  tags                                = var.tags
+
   default_node_pool {
     name           = "system"
     node_count     = 2
