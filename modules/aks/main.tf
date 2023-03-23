@@ -43,4 +43,5 @@ resource "azurerm_kubernetes_cluster" "main" {
     docker_bridge_cidr = "172.17.0.1/16"
   }
 
+  depends_on = [azurerm_role_assignment.network]
 }
