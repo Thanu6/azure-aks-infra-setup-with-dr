@@ -27,3 +27,6 @@ variable "admin_password" {
   sensitive = true
 }
 
+variable "tags" {
+  type = map(string)
+}
