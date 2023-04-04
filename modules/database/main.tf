@@ -7,5 +7,6 @@ resource "azurerm_postgresql_flexible_server" "main" {
   private_dns_zone_id          = var.private_dns_zone_id
   administrator_login          = var.admin_username
   administrator_password       = var.admin_password #gitleaks:allow
+  sku_name                     = "GP_Standard_D2s_v3"
   storage_mb                   = 32768
 }
