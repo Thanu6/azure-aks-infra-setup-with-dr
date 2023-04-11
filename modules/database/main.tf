@@ -13,4 +13,10 @@ resource "azurerm_postgresql_flexible_server" "main" {
   geo_redundant_backup_enabled = true
   tags                         = var.tags
 
+  lifecycle {
+    precondition {
+      condition     = try(length(var.admin_password) >= 16, false)
+      error_message = "Provide a PostgreSQL administrator password of at least 16 characters."
+    }
+  }
 }
