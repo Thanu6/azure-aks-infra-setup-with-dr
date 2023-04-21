@@ -24,6 +24,7 @@ module "network" {
 }
 
 module "aks" {
+  count  = var.enable_aks ? 1 : 0
   source = "./modules/aks"
 
   name                = local.name
