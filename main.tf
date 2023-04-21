@@ -35,3 +35,16 @@ module "aks" {
   tags                = local.tags
 }
 
+module "database" {
+  source = "./modules/database"
+
+  name                = "${var.project_name}-postgres"
+  location            = azurerm_resource_group.main.location
+  resource_group_name = azurerm_resource_group.main.name
+  subnet_id           = module.network.database_subnet_id
+  private_dns_zone_id = module.network.database_dns_zone_id
+  admin_username      = var.db_admin_username
+  admin_password      = var.db_admin_password #gitleaks:allow
+  tags                = local.tags
+
+}
