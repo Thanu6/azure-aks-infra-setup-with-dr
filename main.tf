@@ -13,3 +13,13 @@ resource "azurerm_resource_group" "main" {
   tags     = local.tags
 }
 
+module "network" {
+  source = "./modules/network"
+
+  name                = local.name
+  location            = azurerm_resource_group.main.location
+  resource_group_name = azurerm_resource_group.main.name
+  vnet_cidr           = var.vnet_cidr
+  tags                = local.tags
+}
+
