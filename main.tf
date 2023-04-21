@@ -23,3 +23,14 @@ module "network" {
   tags                = local.tags
 }
 
+module "aks" {
+  source = "./modules/aks"
+
+  name                = local.name
+  location            = azurerm_resource_group.main.location
+  resource_group_name = azurerm_resource_group.main.name
+  vnet_id             = module.network.vnet_id
+  subnet_id           = module.network.aks_subnet_id
+  tags                = local.tags
+}
+
