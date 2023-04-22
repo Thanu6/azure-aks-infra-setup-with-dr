@@ -48,4 +48,5 @@ module "database" {
   admin_password      = var.db_admin_password #gitleaks:allow
   tags                = local.tags
 
+  depends_on = [module.network]
 }
