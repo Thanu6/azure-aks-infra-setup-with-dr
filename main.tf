@@ -36,6 +36,7 @@ module "aks" {
 }
 
 module "database" {
+  count  = var.deployment_mode == "primary" ? 1 : 0
   source = "./modules/database"
 
   name                = "${var.project_name}-postgres"
