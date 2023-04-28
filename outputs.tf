@@ -10,3 +10,7 @@ output "aks_cluster_name" {
   value = var.enable_aks ? module.aks[0].name : null
 }
 
+output "database_fqdn" {
+  value = var.deployment_mode == "primary" ? module.database[0].fqdn : null
+}
+
