@@ -18,3 +18,7 @@ output "database_subnet_id" {
   value = module.network.database_subnet_id
 }
 
+output "database_private_dns_zone_id" {
+  value = module.network.database_dns_zone_id
+}
+
