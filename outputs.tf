@@ -14,3 +14,7 @@ output "database_fqdn" {
   value = var.deployment_mode == "primary" ? module.database[0].fqdn : null
 }
 
+output "database_subnet_id" {
+  value = module.network.database_subnet_id
+}
+
