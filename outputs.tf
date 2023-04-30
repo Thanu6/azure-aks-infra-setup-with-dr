@@ -22,3 +22,6 @@ output "database_private_dns_zone_id" {
   value = module.network.database_dns_zone_id
 }
 
+output "nat_gateway_public_ip" {
+  value = module.network.nat_gateway_public_ip
+}
