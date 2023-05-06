@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="azure-architecture" name="Azure architecture">
+    <mxGraphModel dx="1680" dy="1080" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1680" pageHeight="1080" math="0" shadow="0" background="#f3f6fa">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="background" value="" style="rounded=0;fillColor=#f3f6fa;strokeColor=none;" vertex="1" parent="1"><mxGeometry x="0" y="0" width="1680" height="1080" as="geometry"/></mxCell>
+        <mxCell id="title" value="Azure AKS infrastructure" style="text;html=0;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=30;fontStyle=1;fontColor=#172c42;" vertex="1" parent="1"><mxGeometry x="32" y="22" width="650" height="40" as="geometry"/></mxCell>
+
+
+
+
+
+
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
