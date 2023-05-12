@@ -12,6 +12,8 @@
         <mxCell id="primary-region" value="" style="rounded=1;arcSize=2;fillColor=#ffffff;strokeColor=#c8d6e5;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="25" y="110" width="790" height="865" as="geometry"/></mxCell>
         <mxCell id="recovery-region" value="" style="rounded=1;arcSize=2;fillColor=#ffffff;strokeColor=#c8d6e5;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="845" y="110" width="810" height="865" as="geometry"/></mxCell>
         <mxCell id="primary-heading" value="Primary region" style="text;html=0;align=left;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#172c42;" vertex="1" parent="1"><mxGeometry x="48" y="128" width="160" height="28" as="geometry"/></mxCell>
+        <mxCell id="primary-location" value="Central India / centralindia" style="text;html=0;align=left;fontFamily=Arial;fontSize=13;fontColor=#53677d;" vertex="1" parent="1"><mxGeometry x="206" y="132" width="230" height="22" as="geometry"/></mxCell>
+        <mxCell id="recovery-heading" value="Recovery region" style="text;html=0;align=left;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#172c42;" vertex="1" parent="1"><mxGeometry x="868" y="128" width="180" height="28" as="geometry"/></mxCell>
 
 
 
