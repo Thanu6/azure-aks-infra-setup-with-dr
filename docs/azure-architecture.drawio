@@ -19,6 +19,8 @@
         <mxCell id="primary-vnet" value="" style="rounded=1;arcSize=3;fillColor=#f8fbff;strokeColor=#69a2cf;strokeWidth=1.7;" vertex="1" parent="1"><mxGeometry x="48" y="278" width="744" height="410" as="geometry"/></mxCell>
         <mxCell id="primary-vnet-icon" value="" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;image=img/lib/azure2/networking/Virtual_Networks.svg;aspect=fixed;" vertex="1" parent="1"><mxGeometry x="66" y="294" width="25" height="25" as="geometry"/></mxCell>
         <mxCell id="primary-vnet-title" value="Virtual network  /  10.40.0.0/16" style="text;html=0;align=left;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#172c42;" vertex="1" parent="1"><mxGeometry x="97" y="294" width="300" height="24" as="geometry"/></mxCell>
+        <mxCell id="recovery-vnet" value="" style="rounded=1;arcSize=3;fillColor=#f8fbff;strokeColor=#69a2cf;strokeWidth=1.7;" vertex="1" parent="1"><mxGeometry x="868" y="278" width="764" height="410" as="geometry"/></mxCell>
+        <mxCell id="recovery-vnet-icon" value="" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;image=img/lib/azure2/networking/Virtual_Networks.svg;aspect=fixed;" vertex="1" parent="1"><mxGeometry x="886" y="294" width="25" height="25" as="geometry"/></mxCell>
 
 
 
