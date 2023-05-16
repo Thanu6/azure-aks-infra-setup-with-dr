@@ -21,6 +21,9 @@
         <mxCell id="primary-vnet-title" value="Virtual network  /  10.40.0.0/16" style="text;html=0;align=left;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#172c42;" vertex="1" parent="1"><mxGeometry x="97" y="294" width="300" height="24" as="geometry"/></mxCell>
         <mxCell id="recovery-vnet" value="" style="rounded=1;arcSize=3;fillColor=#f8fbff;strokeColor=#69a2cf;strokeWidth=1.7;" vertex="1" parent="1"><mxGeometry x="868" y="278" width="764" height="410" as="geometry"/></mxCell>
         <mxCell id="recovery-vnet-icon" value="" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;image=img/lib/azure2/networking/Virtual_Networks.svg;aspect=fixed;" vertex="1" parent="1"><mxGeometry x="886" y="294" width="25" height="25" as="geometry"/></mxCell>
+        <mxCell id="recovery-vnet-title" value="Virtual network  /  10.41.0.0/16" style="text;html=0;align=left;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#172c42;" vertex="1" parent="1"><mxGeometry x="917" y="294" width="300" height="24" as="geometry"/></mxCell>
+        <mxCell id="p-aks-subnet" value="" style="rounded=1;arcSize=5;fillColor=#eaf4ff;strokeColor=#a6c5e1;strokeWidth=1;" vertex="1" parent="1"><mxGeometry x="68" y="338" width="340" height="170" as="geometry"/></mxCell>
+        <mxCell id="p-db-subnet" value="" style="rounded=1;arcSize=5;fillColor=#edf8f4;strokeColor=#a6d2c2;strokeWidth=1;" vertex="1" parent="1"><mxGeometry x="428" y="338" width="344" height="170" as="geometry"/></mxCell>
 
 
 
