@@ -28,6 +28,8 @@
         <mxCell id="r-db-subnet" value="" style="rounded=1;arcSize=5;fillColor=#edf8f4;strokeColor=#a6d2c2;strokeWidth=1;" vertex="1" parent="1"><mxGeometry x="1248" y="338" width="364" height="170" as="geometry"/></mxCell>
         <mxCell id="p-aks-subnet-label" value="AKS SUBNET  /  10.40.0.0/20" style="text;html=0;align=left;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#52667e;" vertex="1" parent="1"><mxGeometry x="82" y="350" width="250" height="20" as="geometry"/></mxCell>
         <mxCell id="p-db-subnet-label" value="DELEGATED DATABASE SUBNET  /  10.40.16.0/24" style="text;html=0;align=left;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#52667e;" vertex="1" parent="1"><mxGeometry x="441" y="350" width="320" height="20" as="geometry"/></mxCell>
+        <mxCell id="r-aks-subnet-label" value="AKS SUBNET  /  10.41.0.0/20" style="text;html=0;align=left;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#52667e;" vertex="1" parent="1"><mxGeometry x="902" y="350" width="250" height="20" as="geometry"/></mxCell>
+        <mxCell id="r-db-subnet-label" value="DELEGATED DATABASE SUBNET  /  10.41.16.0/24" style="text;html=0;align=left;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#52667e;" vertex="1" parent="1"><mxGeometry x="1261" y="350" width="330" height="20" as="geometry"/></mxCell>
 
 
 
