@@ -32,6 +32,8 @@
         <mxCell id="r-db-subnet-label" value="DELEGATED DATABASE SUBNET  /  10.41.16.0/24" style="text;html=0;align=left;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#52667e;" vertex="1" parent="1"><mxGeometry x="1261" y="350" width="330" height="20" as="geometry"/></mxCell>
 
 
+        <mxCell id="control-plane" value="" style="rounded=1;arcSize=10;fillColor=#ffffff;strokeColor=#a7b9cc;strokeWidth=1.2;" vertex="1" parent="1"><mxGeometry x="68" y="182" width="225" height="66" as="geometry"/></mxCell>
+        <mxCell id="control-icon" value="" style="shape=image;image=img/lib/azure2/containers/Kubernetes_Services.svg;aspect=fixed;" vertex="1" parent="1"><mxGeometry x="80" y="199" width="30" height="30" as="geometry"/></mxCell>
 
 
 
