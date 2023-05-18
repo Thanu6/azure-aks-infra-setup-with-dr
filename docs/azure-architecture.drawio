@@ -36,6 +36,8 @@
         <mxCell id="control-icon" value="" style="shape=image;image=img/lib/azure2/containers/Kubernetes_Services.svg;aspect=fixed;" vertex="1" parent="1"><mxGeometry x="80" y="199" width="30" height="30" as="geometry"/></mxCell>
         <mxCell id="control-label" value="AKS control plane&#xa;Azure managed" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#172c42;spacing=0;" vertex="1" parent="1"><mxGeometry x="118" y="191" width="165" height="48" as="geometry"/></mxCell>
         <mxCell id="identity" value="" style="rounded=1;arcSize=10;fillColor=#ffffff;strokeColor=#a7b9cc;strokeWidth=1.2;" vertex="1" parent="1"><mxGeometry x="315" y="182" width="245" height="66" as="geometry"/></mxCell>
+        <mxCell id="identity-icon" value="" style="shape=image;image=img/lib/azure2/identity/Managed_Identities.svg;aspect=fixed;" vertex="1" parent="1"><mxGeometry x="327" y="199" width="30" height="30" as="geometry"/></mxCell>
+        <mxCell id="identity-label" value="Managed identity&#xa;Network Contributor on VNet" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#172c42;spacing=0;" vertex="1" parent="1"><mxGeometry x="364" y="191" width="186" height="48" as="geometry"/></mxCell>
 
 
 
