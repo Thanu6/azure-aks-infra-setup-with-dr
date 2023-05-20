@@ -40,7 +40,10 @@
         <mxCell id="identity-label" value="Managed identity&#xa;Network Contributor on VNet" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#172c42;spacing=0;" vertex="1" parent="1"><mxGeometry x="364" y="191" width="186" height="48" as="geometry"/></mxCell>
         <mxCell id="internet" value="" style="rounded=1;arcSize=10;fillColor=#ffffff;strokeColor=#a7b9cc;strokeWidth=1.2;" vertex="1" parent="1"><mxGeometry x="582" y="182" width="190" height="66" as="geometry"/></mxCell>
         <mxCell id="internet-icon" value="" style="shape=image;image=img/lib/azure2/general/Globe.svg;aspect=fixed;" vertex="1" parent="1"><mxGeometry x="595" y="200" width="28" height="28" as="geometry"/></mxCell>
+        <mxCell id="internet-label" value="Internet egress&#xa;No Internet Gateway" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#172c42;spacing=0;" vertex="1" parent="1"><mxGeometry x="630" y="190" width="137" height="48" as="geometry"/></mxCell>
+        <mxCell id="recovery-status" value="Pilot light: deploy networking first&#xa;Create AKS and restore the database manually during recovery" style="rounded=1;arcSize=8;fillColor=#f5f9fd;strokeColor=#9eb6cd;dashed=1;dashPattern=5 4;align=left;verticalAlign=middle;whiteSpace=wrap;spacingLeft=14;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#294660;" vertex="1" parent="1"><mxGeometry x="890" y="182" width="720" height="66" as="geometry"/></mxCell>
 
+        <mxCell id="private-endpoint" value="" style="rounded=1;arcSize=10;fillColor=#ffffff;strokeColor=#9bb5cf;strokeWidth=1;" vertex="1" parent="1"><mxGeometry x="80" y="393" width="135" height="75" as="geometry"/></mxCell>
 
 
       </root>
