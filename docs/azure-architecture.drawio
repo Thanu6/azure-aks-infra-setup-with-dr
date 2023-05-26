@@ -52,6 +52,8 @@
         <mxCell id="primary-db" value="" style="rounded=1;arcSize=10;fillColor=#ffffff;strokeColor=#9bb5cf;strokeWidth=1;" vertex="1" parent="1"><mxGeometry x="472" y="393" width="255" height="75" as="geometry"/></mxCell>
         <mxCell id="primary-db-icon" value="" style="shape=image;image=img/lib/azure2/databases/Azure_Database_PostgreSQL_Server.svg;aspect=fixed;" vertex="1" parent="1"><mxGeometry x="486" y="410" width="30" height="30" as="geometry"/></mxCell>
         <mxCell id="primary-db-label" value="PostgreSQL Flexible Server&#xa;Private access / PostgreSQL 14" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#172c42;spacing=0;" vertex="1" parent="1"><mxGeometry x="524" y="401" width="197" height="49" as="geometry"/></mxCell>
+        <mxCell id="db-connection-label" value="5432" style="text;html=0;align=center;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#52667e;" vertex="1" parent="1"><mxGeometry x="408" y="408" width="55" height="18" as="geometry"/></mxCell>
+        <mxCell id="recovery-aks" value="" style="rounded=1;arcSize=10;fillColor=#ffffff;strokeColor=#8fa9c1;strokeWidth=1;dashed=1;dashPattern=5 4;" vertex="1" parent="1"><mxGeometry x="923" y="393" width="270" height="75" as="geometry"/></mxCell>
 
 
       </root>
