@@ -70,6 +70,8 @@
         <mxCell id="p-pip-icon" value="" style="shape=image;image=img/lib/azure2/networking/Public_IP_Addresses.svg;aspect=fixed;" vertex="1" parent="1"><mxGeometry x="493" y="584" width="28" height="28" as="geometry"/></mxCell>
         <mxCell id="p-pip-label" value="Public IP&#xa;Outbound address" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#172c42;spacing=0;" vertex="1" parent="1"><mxGeometry x="529" y="573" width="140" height="50" as="geometry"/></mxCell>
         <mxCell id="p-network-note" value="Route table and NAT Gateway associated with the AKS subnet" style="text;html=0;align=left;fontFamily=Arial;fontSize=11;fontColor=#53677d;" vertex="1" parent="1"><mxGeometry x="72" y="649" width="560" height="20" as="geometry"/></mxCell>
+        <mxCell id="recovery-route" value="" style="rounded=1;arcSize=10;fillColor=#ffffff;strokeColor=#9bb5cf;strokeWidth=1;" vertex="1" parent="1"><mxGeometry x="888" y="564" width="195" height="75" as="geometry"/></mxCell>
+        <mxCell id="r-route-icon" value="" style="shape=image;image=img/lib/azure2/networking/Route_Tables.svg;aspect=fixed;" vertex="1" parent="1"><mxGeometry x="900" y="584" width="28" height="28" as="geometry"/></mxCell>
 
       </root>
     </mxGraphModel>
