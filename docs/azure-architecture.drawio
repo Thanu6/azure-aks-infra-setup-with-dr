@@ -74,6 +74,8 @@
         <mxCell id="r-route-icon" value="" style="shape=image;image=img/lib/azure2/networking/Route_Tables.svg;aspect=fixed;" vertex="1" parent="1"><mxGeometry x="900" y="584" width="28" height="28" as="geometry"/></mxCell>
         <mxCell id="r-route-label" value="Route table&#xa;0.0.0.0/0 → Internet" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#172c42;spacing=0;" vertex="1" parent="1"><mxGeometry x="936" y="573" width="140" height="50" as="geometry"/></mxCell>
         <mxCell id="recovery-nat" value="" style="rounded=1;arcSize=10;fillColor=#ffffff;strokeColor=#9bb5cf;strokeWidth=1;" vertex="1" parent="1"><mxGeometry x="1102" y="564" width="178" height="75" as="geometry"/></mxCell>
+        <mxCell id="r-nat-icon" value="" style="shape=image;image=img/lib/azure2/networking/NAT.svg;aspect=fixed;" vertex="1" parent="1"><mxGeometry x="1114" y="584" width="28" height="28" as="geometry"/></mxCell>
+        <mxCell id="r-nat-label" value="NAT Gateway&#xa;Subnet egress" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#172c42;spacing=0;" vertex="1" parent="1"><mxGeometry x="1149" y="573" width="124" height="50" as="geometry"/></mxCell>
 
       </root>
     </mxGraphModel>
