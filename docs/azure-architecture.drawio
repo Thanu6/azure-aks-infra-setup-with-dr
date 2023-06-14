@@ -82,6 +82,8 @@
         <mxCell id="r-network-note" value="Route table and NAT Gateway associated with the AKS subnet" style="text;html=0;align=left;fontFamily=Arial;fontSize=11;fontColor=#53677d;" vertex="1" parent="1"><mxGeometry x="892" y="649" width="560" height="20" as="geometry"/></mxCell>
 
         <mxCell id="primary-dns" value="" style="rounded=1;arcSize=10;fillColor=#ffffff;strokeColor=#9bb5cf;strokeWidth=1;" vertex="1" parent="1"><mxGeometry x="68" y="718" width="315" height="70" as="geometry"/></mxCell>
+        <mxCell id="p-dns-icon" value="" style="shape=image;image=img/lib/azure2/networking/DNS_Zones.svg;aspect=fixed;" vertex="1" parent="1"><mxGeometry x="82" y="737" width="28" height="28" as="geometry"/></mxCell>
+        <mxCell id="p-dns-label" value="PostgreSQL private DNS zone&#xa;Linked to primary VNet" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#172c42;spacing=0;" vertex="1" parent="1"><mxGeometry x="118" y="726" width="255" height="49" as="geometry"/></mxCell>
       </root>
     </mxGraphModel>
   </diagram>
