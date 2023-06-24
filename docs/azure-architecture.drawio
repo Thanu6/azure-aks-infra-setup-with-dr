@@ -92,6 +92,8 @@
         <mxCell id="p-backup-label" value="PostgreSQL managed backups&#xa;14-day retention" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#172c42;spacing=0;" vertex="1" parent="1"><mxGeometry x="486" y="849" width="264" height="50" as="geometry"/></mxCell>
         <mxCell id="recovery-backup" value="" style="rounded=1;arcSize=10;fillColor=#eff9f5;strokeColor=#70b49d;strokeWidth=1.3;" vertex="1" parent="1"><mxGeometry x="1270" y="840" width="325" height="75" as="geometry"/></mxCell>
         <mxCell id="r-backup-icon" value="" style="shape=image;image=img/lib/azure2/databases/Azure_Database_PostgreSQL_Server.svg;aspect=fixed;" vertex="1" parent="1"><mxGeometry x="1285" y="861" width="28" height="28" as="geometry"/></mxCell>
+        <mxCell id="r-backup-label" value="Geo-redundant backup copy&#xa;Service-managed / manual restore" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#172c42;spacing=0;" vertex="1" parent="1"><mxGeometry x="1321" y="849" width="264" height="50" as="geometry"/></mxCell>
+        <mxCell id="backup-label" value="asynchronous geo-replication" style="text;html=0;align=center;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#27715e;" vertex="1" parent="1"><mxGeometry x="852" y="853" width="320" height="20" as="geometry"/></mxCell>
       </root>
     </mxGraphModel>
   </diagram>
