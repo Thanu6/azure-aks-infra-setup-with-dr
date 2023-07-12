@@ -27,3 +27,9 @@ This configuration pins AzureRM 3.37.0, Kubernetes 1.24, and PostgreSQL 14.
 Kubernetes 1.24 is no longer supported for new AKS clusters; update and test
 the versions before deploying today. Verify regional capacity and geo-backup
 support for your subscription.
+
+Authenticate to Azure and select the intended subscription. Copy `sample.tfvars`
+to `terraform.tfvars` if you do not already have one, and choose a globally
+unique `project_name`. Set `TF_VAR_db_admin_password` securely in your shell or
+deployment environment; the value must satisfy Azure's password policy and be
+at least 16 characters long. Do not put credentials in the sample file.
