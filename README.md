@@ -20,3 +20,10 @@ disaster recovery.
 Azure uses an Internet next hop and NAT Gateway rather than a separate
 Internet Gateway resource. The primary region is Central India; its paired
 recovery region is South India.
+
+## Deployment
+
+This configuration pins AzureRM 3.37.0, Kubernetes 1.24, and PostgreSQL 14.
+Kubernetes 1.24 is no longer supported for new AKS clusters; update and test
+the versions before deploying today. Verify regional capacity and geo-backup
+support for your subscription.
