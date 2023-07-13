@@ -33,3 +33,13 @@ to `terraform.tfvars` if you do not already have one, and choose a globally
 unique `project_name`. Set `TF_VAR_db_admin_password` securely in your shell or
 deployment environment; the value must satisfy Azure's password policy and be
 at least 16 characters long. Do not put credentials in the sample file.
+
+```sh
+terraform init
+terraform workspace new primary
+terraform fmt -check -recursive
+terraform validate
+terraform plan -out=primary.tfplan
+terraform apply primary.tfplan
+terraform output
+```
