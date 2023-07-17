@@ -48,3 +48,7 @@ The workspace command is needed only once; use `terraform workspace select
 primary` on subsequent runs. If using a remote backend, configure it before
 initialization. Terraform state and saved plans contain the database password
 and may contain AKS credentials. Restrict access and use encrypted storage.
+
+The AKS API is private. `kubectl` needs connectivity and DNS resolution to the
+VNet or a connected network; this configuration does not create a VPN or
+access host. Azure RBAC permissions and quotas are required for deployment.
