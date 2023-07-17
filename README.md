@@ -43,3 +43,8 @@ terraform plan -out=primary.tfplan
 terraform apply primary.tfplan
 terraform output
 ```
+
+The workspace command is needed only once; use `terraform workspace select
+primary` on subsequent runs. If using a remote backend, configure it before
+initialization. Terraform state and saved plans contain the database password
+and may contain AKS credentials. Restrict access and use encrypted storage.
