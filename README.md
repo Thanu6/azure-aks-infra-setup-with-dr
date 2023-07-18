@@ -52,3 +52,10 @@ and may contain AKS credentials. Restrict access and use encrypted storage.
 The AKS API is private. `kubectl` needs connectivity and DNS resolution to the
 VNet or a connected network; this configuration does not create a VPN or
 access host. Azure RBAC permissions and quotas are required for deployment.
+
+## Disaster recovery
+
+Backups are replicated asynchronously to South India. There is no automatic
+regional failover. Recovery depends on the most recent available geo-backup;
+monitor backups and test restores. The AKS cluster, application images,
+Kubernetes objects, secrets and traffic endpoints are not replicated.
