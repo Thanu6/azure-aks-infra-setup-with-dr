@@ -59,3 +59,9 @@ Backups are replicated asynchronously to South India. There is no automatic
 regional failover. Recovery depends on the most recent available geo-backup;
 monitor backups and test restores. The AKS cluster, application images,
 Kubernetes objects, secrets and traffic endpoints are not replicated.
+
+Prepare recovery networking in a separate Terraform workspace and use a
+non-overlapping VNet CIDR. Keep the recovery state accessible if the primary
+region is unavailable; workspaces alone do not provide regional redundancy.
+The recovery VNet, DNS, route table and NAT Gateway incur charges even when AKS
+is disabled.
