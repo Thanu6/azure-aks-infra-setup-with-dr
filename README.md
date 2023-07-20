@@ -77,3 +77,9 @@ terraform plan \
 terraform apply recovery.tfplan
 terraform output
 ```
+
+Use the same `project_name` as the primary deployment. On subsequent runs,
+select the recovery workspace and pass the same recovery values. The local
+`terraform.tfvars` is also loaded automatically; the command-line values above
+override it. Retain the recovery values in a separate, securely stored
+`recovery.tfvars` for repeatable operations.
