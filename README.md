@@ -65,3 +65,15 @@ non-overlapping VNet CIDR. Keep the recovery state accessible if the primary
 region is unavailable; workspaces alone do not provide regional redundancy.
 The recovery VNet, DNS, route table and NAT Gateway incur charges even when AKS
 is disabled.
+
+```sh
+terraform workspace new recovery
+terraform plan \
+  -var="deployment_mode=recovery" \
+  -var="location=southindia" \
+  -var="vnet_cidr=10.41.0.0/16" \
+  -var="enable_aks=false" \
+  -out=recovery.tfplan
+terraform apply recovery.tfplan
+terraform output
+```
