@@ -83,3 +83,15 @@ select the recovery workspace and pass the same recovery values. The local
 `terraform.tfvars` is also loaded automatically; the command-line values above
 override it. Retain the recovery values in a separate, securely stored
 `recovery.tfvars` for repeatable operations.
+
+To recover after a regional outage:
+
+1. Select the recovery workspace and apply the recovery configuration with
+   `enable_aks=true`, using the same recovery region and VNet CIDR.
+2. Geo-restore the primary PostgreSQL server through the Azure portal into
+   South India. Choose the recovery VNet, delegated database subnet and private
+   DNS zone shown in `terraform output`. The restore creates a new server and
+   is not managed by this Terraform state.
+3. Confirm private DNS and database connectivity, deploy the application and
+   update database and traffic endpoints. Restore or recreate application
+   secrets separately.
