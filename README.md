@@ -95,3 +95,7 @@ To recover after a regional outage:
 3. Confirm private DNS and database connectivity, deploy the application and
    update database and traffic endpoints. Restore or recreate application
    secrets separately.
+
+Use separate, resilient state storage and protect both state and backup access.
+Geo-restore requires an available geo-backup and can take time; test the full
+procedure before relying on it.
